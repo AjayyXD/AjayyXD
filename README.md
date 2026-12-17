@@ -1,16 +1,21 @@
-## Hi there 👋
 
-<!--
-**AjayyXD/AjayyXD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```console
+ajay@github:~$ whoami
+Ajay Pradeep
+B.Tech CSE @ IIIT Kottayam (2024-2028), Kerala
+Competitive programmer. I build developer tools.
 
-Here are some ideas to get you started:
+ajay@github:~$ cat stack.txt
+C/C++  Python  Java  FastAPI  MySQL/MariaDB  Git  Linux
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### `ajay@github:~$ ls projects/`
+
+- [`hotspotctl`](https://github.com/AjayyXD/hotspotctl): Linux hotspot manager written in C
+- [`GlideFS`](https://github.com/AjayyXD/GlideFS): cross-network file sharing over Samba, Tailscale and hotspotctl
+- [`Kyber`](https://github.com/AjayyXD/Kyber): terminal-style hyprlock theme with live system stats
+- [`Trackforces`](https://github.com/AjayyXD/trackforces): Codeforces performance dashboard in the terminal
+
+### `ajay@github:~$ cat contact.txt`
+
+[Codeforces](https://codeforces.com/profile/AjayyXD) · [LinkedIn](https://linkedin.com/in/AjayyXD) · [Email](mailto: ajaypradeep360@gmail.com)
